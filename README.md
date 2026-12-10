@@ -37,4 +37,4 @@ For testing, a constant current was drawn through the PCB Screw Switch for a dur
 
 <img width="750" height="421" alt="thermal_graph4" src="https://github.com/user-attachments/assets/de3f45d9-8e96-4f93-9e92-7a07bba17c0d" />
 
-While the switch did get hot (especially under higher loads), it did not fail in any matter during these tests.  This includes PCB delamination, melting copper, seized screws, or any other failure mode.  For the intended weight class usage (fairy, ant), it is highly unlikely that the average robot would exceed the tested currents.
+While the switch did get hot (especially under higher loads), it did not cause a failure of any kind during these tests.  This includes PCB delamination, melting copper, seized screws, or any other failure mode.  For the intended weight class usage (fairy, ant), it is highly unlikely that the average robot would exceed the tested currents.  Higher current testing/repeated trials will be performed in the near future.
