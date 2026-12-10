@@ -33,7 +33,6 @@ The PCB Screw Switch is a tiny power switch solution intended for lower weight-c
 ## Thermal Testing
 The PCB Screw Switch has undergone constant current testing to help characterize thermal performance and limits under high current loads.
 
-### Testing Procedure
 For testing, a constant current was drawn through the PCB Screw Switch for a duration of 4.5 minutes (270 seconds), or 150% of an average-length combat robotics match.  This test was performed for several difference current draws, including a no-draw control trial.  A thermal camera was used to captured the temperature of the switch for this duration, which is plotted below.
 
 <img width="750" height="421" alt="thermal_graph4" src="https://github.com/user-attachments/assets/de3f45d9-8e96-4f93-9e92-7a07bba17c0d" />
