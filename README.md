@@ -11,9 +11,9 @@ Combat robots have the potential to be dangerous.  It is your responsibility to 
 The manufacturers and distributors of this product are not responsible for your safety and not liable for any damage or harm caused by the use, proper or improper, of this device.  By using this device, you acknowledge this and accept the full responsibilities for the setup, use, and operation of this device.
 
 ## Table of Contents
-- [Overview](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#overview)
-- [Assembly](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#assembly)
-- [Thermal Testing](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#thermal-testing)
+- [Overview](https://github.com/anonymous-k1wi/PCB-Screw-Switch/tree/main#overview)
+- [Assembly](https://github.com/anonymous-k1wi/PCB-Screw-Switch/tree/main#assembly)
+- [Thermal Testing](https://github.com/anonymous-k1wi/PCB-Screw-Switch/tree/main#thermal-testing)
 
 ## Overview
 The PCB Screw Switch is a tiny power switch solution intended for lower weight-class combat robots (fairy, ant).  It uses M3 hardware for the main power switch and M2 self-tapping hardware for mounting.  It has been tested capable of handling at least 40A continuously for an entire match duration.
