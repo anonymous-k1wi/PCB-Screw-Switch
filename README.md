@@ -12,8 +12,8 @@ The manufacturers and distributors of this product are not responsible for your 
 
 ## Table of Contents
 - [Overview](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#overview)
-- [Assembly](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#overview)
-- [Thermal Testing](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#overview)
+- [Assembly](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#assembly)
+- [Thermal Testing](https://github.com/anonymous-k1wi/PCB-Screw-Switch/blob/main/README.md#thermal-testing)
 
 ## Overview
 The PCB Screw Switch is a tiny power switch solution intended for lower weight-class combat robots (fairy, ant).  It uses M3 hardware for the main power switch and M2 self-tapping hardware for mounting.  It has been tested capable of handling at least 40A continuously for an entire match duration.
